@@ -247,8 +247,9 @@ Fabで配布されるパッケージは [Fab Standard License (Fab EULA)](https:
 
 ## 履歴
 
-- (2026/12/13) v3.0<br>
-  UE5.9に対応し、Linuxで`UAssetDefinition_PulldownContents`のリンクに失敗する問題を修正しました。
+- (2026/12/13) v3.0  
+  UE5.9に対応しました  
+  Linuxで`UAssetDefinition_PulldownContents`のリンクに失敗する問題を修正しました
 
 - (2026/06/21) v2.9  
   UE5.8に対応しました  
