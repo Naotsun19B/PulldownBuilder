@@ -36,16 +36,22 @@ namespace PulldownBuilder
 		return FAssetSupportResponse::NotSupported();
 	}
 
-	IMPLEMENT_INTRINSIC_CLASS(
-		UAssetDefinition_PulldownContents,
-		PULLDOWNBUILDER_API,
-		UAssetDefinitionDefault,
-		UNREALED_API,
-		TEXT("/Script/PulldownBuilder"),
-		{
-		}
-	)
 #endif
 }
+
+#if ENABLE_ASSET_DEFINITION
+using namespace PulldownBuilder;
+// IMPLEMENT_INTRINSIC_CLASS must be at global scope: inside the namespace the
+// superclass construct function gets namespace-qualified and fails to link on Linux.
+IMPLEMENT_INTRINSIC_CLASS(
+	UAssetDefinition_PulldownContents,
+	PULLDOWNBUILDER_API,
+	UAssetDefinitionDefault,
+	UNREALED_API,
+	TEXT("/Script/PulldownBuilder"),
+	{
+	}
+)
+#endif
 
 #undef LOCTEXT_NAMESPACE

@@ -3,7 +3,6 @@
 #pragma once
 
 #include "CoreMinimal.h"
-#include "Templates/IsArray.h"
 #include "PulldownBuilder/Types/PulldownRow.h"
 #include "PulldownStruct/PulldownBuilderGlobals.h"
 #if UE_5_00_OR_LATER
@@ -38,9 +37,9 @@ public:
 	// Constructor.
 	explicit FPulldownRows(const int32 NumOfReserves = INDEX_NONE);
 	explicit FPulldownRows(const TArray<FPulldownRow>& BlueprintValue);
-	template<typename TSourceArray, typename TEnableIf<TIsArray<TSourceArray>::Value, nullptr_t>::Type = nullptr>
-	explicit FPulldownRows(const TSourceArray& SourceArray)
-		: FPulldownRows(SourceArray.Num())
+	template<typename ElementType, SIZE_T NumElements>
+	explicit FPulldownRows(const ElementType (&)[NumElements])
+		: FPulldownRows(static_cast<int32>(NumElements))
 	{
 	}
 	template<typename TSourceMap, typename TEnableIf<TIsTMap<TSourceMap>::Value, nullptr_t>::Type = nullptr>
