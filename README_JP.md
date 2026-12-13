@@ -1,4 +1,4 @@
-![UE Version](https://img.shields.io/badge/Unreal%20Engine-4.27--5.8-0e1128?logo=unrealengine&logoColor=white)
+![UE Version](https://img.shields.io/badge/Unreal%20Engine-4.27--5.9-0e1128?logo=unrealengine&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![License: Fab Standard License (Fab EULA)](https://img.shields.io/badge/license-Fab%20Standard%20License%20%28Fab%20EULA%29-blue)](https://www.fab.com/eula)
 [![X (formerly Twitter) Follow](https://img.shields.io/twitter/follow/Naotsun_UE?style=social)](https://twitter.com/Naotsun_UE)
@@ -33,7 +33,7 @@
 
 ## 動作環境  
 
-対象バージョン : UE4.27 ~ 5.8  
+対応する Unreal Engine バージョンは 4.27 および 5.0〜5.9 です。<br>
 対象プラットフォーム :  Windows, Mac, Linux (ランタイムモジュールはプラットフォームの制限無し)   
 
 ## インストール  
@@ -246,6 +246,9 @@ Fabで配布されるパッケージは [Fab Standard License (Fab EULA)](https:
 [Naotsun](https://twitter.com/Naotsun_UE)
 
 ## 履歴
+
+- (2026/12/13) v3.0<br>
+  UE5.9に対応し、Linuxで`UAssetDefinition_PulldownContents`のリンクに失敗する問題を修正しました。
 
 - (2026/06/21) v2.9  
   UE5.8に対応しました  
