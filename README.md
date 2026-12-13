@@ -249,7 +249,7 @@ Unless explicitly stated otherwise, all documentation content in this repository
 
 - (2026/12/13) v3.0  
   Added support for UE5.9   
-  Fixed a Linux linker error involving `UAssetDefinition_PulldownContents`.
+  Fixed a Linux linker error involving `UAssetDefinition_PulldownContents`
 
 - (2026/06/21) v2.9  
   Added support for UE5.8  
